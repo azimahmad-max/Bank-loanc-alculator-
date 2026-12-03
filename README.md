@@ -88,3 +88,11 @@ All four test cases supplied in the project sheet were run individually. Their c
 
 ## 12. Notes
 The program follows the supplied project-sheet rules. For the invalid-input test case, validation stops at the first invalid field, so the program does not continue to calculate an EMI.
+## Project Mentor
+
+**Mentored by:** [Mr. Satyaprakash Sethy](https://github.com/SATYAPRAKASHSETHY)
+
+**GitHub:** [@SATYAPRAKASHSETHY](https://github.com/SATYAPRAKASHSETHY)
+
+**Role:** Python Mentor / Technical Guide
+
